@@ -1,0 +1,6 @@
+Flask
+SpeechRecognition
+wikipedia
+pyjokes
+pywhatkit
+PyAudio
